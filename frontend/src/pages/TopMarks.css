@@ -1,0 +1,108 @@
+/* Container title */
+.topmarks-title {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Card base */
+.topmark-card {
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #ffffff;
+}
+
+/* Hover effect – same feel as Sections */
+.topmark-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  background: linear-gradient(135deg, #fff7e6, #fff1cc);
+}
+
+/* Trophy icon */
+.topmark-icon {
+  font-size: 42px;
+}
+
+/* Student name */
+.topmark-name {
+  font-weight: 600;
+}
+
+/* Marks badge */
+.topmark-badge {
+  font-size: 1rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+/* Section text */
+.topmark-section {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Shared dashboard card base */
+.dashboard-card {
+  border-radius: 16px;
+  padding: 28px;
+  text-align: center;
+  cursor: pointer;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon circle (same as Sections) */
+.dashboard-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 14px;
+}
+
+/* Sections icon color */
+.section-icon {
+  background-color: #198754; /* green */
+  color: #fff;
+}
+
+/* Top marks icon color */
+.topmarks-icon {
+  background-color: #ffc107; /* yellow */
+  color: #000;
+}
+
+/* Card title */
+.dashboard-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* View text */
+.dashboard-link {
+  font-size: 14px;
+  color: #6c757d;
+}

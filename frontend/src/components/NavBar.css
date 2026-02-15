@@ -1,0 +1,96 @@
+/* ===== NAVBAR BASE ===== */
+.navbar {
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ===== BRAND ===== */
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.45rem;
+  letter-spacing: 0.6px;
+  color: #ffffff !important;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Small glow on brand hover */
+.navbar-brand:hover {
+  text-shadow: 0 0 8px rgba(255, 193, 7, 0.6);
+}
+
+/* ===== NAV LINKS ===== */
+.navbar-nav .nav-link {
+  position: relative;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-left: 1.2rem;
+  padding: 0.4rem 0;
+  color: #dcdcdc !important;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+/* Animated underline */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background-color: #ffc107;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* ===== ACTIVE LINK ===== */
+.navbar-nav .nav-link.active {
+  color: #ffc107 !important;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* ===== TOGGLER ===== */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* ===== MOBILE VIEW ===== */
+@media (max-width: 991px) {
+  .navbar-nav {
+    margin-top: 1rem;
+    background: #1e1e1e;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+  }
+
+  .navbar-nav .nav-link {
+    margin: 0.6rem 0;
+  }
+
+  .navbar-nav .nav-link::after {
+    display: none;
+  }
+}

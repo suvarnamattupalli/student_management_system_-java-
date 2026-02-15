@@ -1,0 +1,29 @@
+.student-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  height: 100%;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.student-card h5 {
+  margin-bottom: 5px;
+}
+
+.student-card p {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.student-card .info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.student-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}

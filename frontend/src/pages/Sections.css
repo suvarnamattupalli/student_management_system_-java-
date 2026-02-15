@@ -1,0 +1,26 @@
+.section-card {
+  height: 180px;
+  background: linear-gradient(135deg, #4e73df, #224abe);
+  color: white;
+  border-radius: 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* 👇 IMPORTANT FIX */
+.section-card:hover {
+  background: linear-gradient(135deg, #375adf, #1b3db3); /* darker shade */
+  color: white;
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Prevent Bootstrap interference */
+.section-card * {
+  pointer-events: none;
+}

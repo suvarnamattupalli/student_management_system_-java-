@@ -1,0 +1,93 @@
+/* ===== Add Student Card ===== */
+
+.card {
+  border-radius: 14px;
+  border: none;
+}
+
+.card-body h4 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* ===== Inputs ===== */
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  transition: all 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Error text */
+.text-danger {
+  font-size: 0.8rem;
+  margin-left: 4px;
+}
+
+/* ===== Save Button ===== */
+
+.btn-primary {
+  background-color: #2563eb;
+  border: none;
+  border-radius: 10px;
+  font-weight: 500;
+  padding: 10px;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+/* ===== Modal Styling ===== */
+
+.modal-content {
+  border-radius: 14px;
+  border: none;
+  animation: scaleIn 0.25s ease-in-out;
+}
+
+.modal-header {
+  border-bottom: none;
+}
+
+.modal-footer {
+  border-top: none;
+}
+
+/* Modal animation */
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Modal buttons */
+.modal-footer .btn {
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+
+/* Secondary modal button */
+.modal-footer .btn-secondary {
+  background-color: #e5e7eb;
+  color: #1f2937;
+  border: none;
+}
+
+.modal-footer .btn-secondary:hover {
+  background-color: #d1d5db;
+}

@@ -1,0 +1,108 @@
+/* ===== CARD ===== */
+.card {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== TITLE ===== */
+.card h4 {
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== SEARCH BAR AREA ===== */
+.row.mb-3 {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+/* Inputs & selects */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 0.55rem 0.75rem;
+  transition: all 0.25s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+/* Refresh button special */
+.btn-secondary {
+  background: linear-gradient(135deg, #6c757d, #495057);
+  border: none;
+}
+
+/* ===== TABLE ===== */
+.table {
+  margin-top: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Header */
+.table thead th {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.7px;
+}
+
+/* Rows hover */
+.table tbody tr {
+  transition: all 0.25s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f5ff;
+  transform: scale(1.01);
+}
+
+/* Marks highlight */
+.table td:nth-child(4) {
+  font-weight: 600;
+  color: #198754;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.btn-sm {
+  padding: 0.35rem 0.6rem;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #ffc107, #ffb300);
+  border: none;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #dc3545, #b02a37);
+  border: none;
+}
+
+/* ===== PAGINATION ===== */
+.d-flex.justify-content-end {
+  margin-top: 1.2rem;
+}
+
+.d-flex.justify-content-end span {
+  font-weight: 500;
+}
+
+/* Pagination buttons hover */
+.d-flex.justify-content-end .btn:hover {
+  transform: translateY(-1px);
+}
+th {
+  min-width: 100px;
+}
